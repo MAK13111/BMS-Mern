@@ -1,0 +1,47 @@
+.bms-receipt-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+.bms-receipt-paper {
+  margin: 0 auto;
+  background-color: #ffffff;
+  color: #000000;
+  font-family: var(--font-mono);
+  padding: 16px;
+  border: 1px dashed #94a3b8;
+  line-height: 1.35;
+}
+
+.bms-receipt-paper--80 {
+  width: 320px;
+  font-size: 11px;
+}
+
+.bms-receipt-paper--58 {
+  width: 240px;
+  font-size: 10px;
+}
+
+.bms-receipt-divider {
+  border: none;
+  border-top: 1px dashed #000000;
+  margin: 8px 0;
+}
+
+.bms-receipt-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+@media print {
+  .bms-receipt-paper {
+    border: none;
+    padding: 0;
+  }
+}

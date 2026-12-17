@@ -1,0 +1,26 @@
+{
+  "skills": {
+    "mongodb-schema-design": {
+      "commit": "967cbea1a51e6b9387304e1e88ebf57151207c70",
+      "computedHash": "da7d7c64696a992fcbb34146daf319a9cc9dffa4fa9ad21457a937c68c32f55e",
+      "skillPath": "skills/mongodb-schema-design/SKILL.md",
+      "source": "mongodb/agent-skills",
+      "sourceType": "github"
+    },
+    "nodejs-backend-patterns": {
+      "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+      "computedHash": "e478380e9c9d245d0c4caf6574d00934aca71fc62101e571262cdd26f958f4f1",
+      "skillPath": "plugins/javascript-typescript/skills/nodejs-backend-patterns/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github"
+    },
+    "vercel-react-best-practices": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "5b2570ca07db182833ba721f0f2c4482370a91a2d4b494050c3388fb8efe6a05",
+      "skillPath": "skills/react-best-practices/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

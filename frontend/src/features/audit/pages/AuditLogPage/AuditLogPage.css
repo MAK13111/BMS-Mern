@@ -1,0 +1,18 @@
+.bms-audit-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.bms-audit-filters {
+  display: grid;
+  grid-template-columns: minmax(220px, 1.5fr) minmax(180px, 1fr) auto;
+  gap: var(--space-3);
+  align-items: end;
+}
+
+@media (max-width: 767px) {
+  .bms-audit-filters {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,100 @@
+.bms-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.bms-field__label {
+  font-size: var(--text-xs);
+  font-weight: var(--font-medium);
+  color: var(--color-text-secondary);
+}
+
+.bms-field__req {
+  color: var(--color-danger-text);
+  margin-left: 2px;
+}
+
+.bms-input-wrap {
+  display: flex;
+  align-items: center;
+  height: 44px;
+  border: 1px solid var(--color-border-control);
+  border-radius: 12px;
+  background-color: var(--color-bg-surface);
+  box-shadow: 0 1px 1px rgba(19, 35, 31, 0.02);
+  transition:
+    border-color var(--duration-fast) var(--easing-standard),
+    box-shadow var(--duration-fast) var(--easing-standard);
+}
+
+.bms-input-wrap:hover:not(.bms-input-wrap--disabled) {
+  border-color: var(--color-border-control-hover);
+}
+
+.bms-input-wrap:focus-within:not(.bms-input-wrap--disabled) {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-primary-soft);
+}
+
+.bms-input-wrap--error {
+  border-color: var(--color-danger);
+}
+
+.bms-input-wrap--disabled {
+  background-color: var(--color-bg-tile);
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.bms-input-wrap__affix {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 var(--space-3);
+  color: var(--color-text-secondary);
+  font-size: var(--text-sm);
+  user-select: none;
+  flex-shrink: 0;
+}
+
+.bms-input-wrap__input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  background: transparent;
+  padding: 0 var(--space-3);
+  font-size: var(--text-base);
+  color: var(--color-text-primary);
+  outline: none;
+}
+
+.bms-input-wrap__input--with-prefix {
+  padding-left: 0;
+}
+
+.bms-input-wrap__input--with-suffix {
+  padding-right: 0;
+}
+
+.bms-input-wrap__input::placeholder {
+  color: var(--color-text-tertiary);
+}
+
+.bms-input-wrap__input:disabled {
+  cursor: not-allowed;
+}
+
+.bms-field__error {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--text-xs);
+  color: var(--color-danger-text);
+  margin: 0;
+}
+
+.bms-field__hint {
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+  margin: 0;
+}

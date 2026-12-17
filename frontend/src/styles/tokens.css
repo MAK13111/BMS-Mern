@@ -1,0 +1,376 @@
+:root,
+[data-theme='light'] {
+  /* Brand & Primary Interactive (Vastraa Calm Emerald) */
+  --color-primary: #0f7a68;
+  --color-primary-hover: #0d6256;
+  --color-primary-active: #0f4f46;
+  --color-primary-disabled: #b4e2d6;
+  --color-primary-soft: rgba(15, 122, 104, 0.1);
+  --color-primary-contrast: #ffffff;
+
+  /* Secondary & Neutrals */
+  --color-secondary: #697a75;
+  --color-secondary-hover: #30443f;
+  --color-secondary-contrast: #ffffff;
+
+  /* Surfaces & Canvas */
+  --color-bg-canvas: #f4f6f2;
+  --color-bg-surface: #ffffff;
+  --color-bg-surface-subtle: #fafbf9;
+  --color-bg-tile: #eff8f5;
+  --color-bg-topbar: rgba(255, 255, 255, 0.88);
+  --color-bg-table-header: #fafbf9;
+  --color-bg-row-hover: #fafbf9;
+  --color-bg-selected: #eff8f5;
+  --color-bg-disabled-row: rgba(15, 122, 104, 0.05);
+  --color-bg-backdrop: rgba(19, 35, 31, 0.45);
+
+  /* Borders & Dividers */
+  --color-border-subtle: #e3e8e3;
+  --color-border-card: #e3e8e3;
+  --color-border-control: #e3e8e3;
+  --color-border-control-hover: #cfd8d2;
+  --color-border-checkbox: #cfd8d2;
+  --color-focus-ring: #0f7a68;
+
+  /* Text Hierarchy */
+  --color-text-primary: #13231f;
+  --color-text-secondary: #30443f;
+  --color-text-muted: #697a75;
+  --color-text-tertiary: #697a75;
+  --color-text-decorative: #94a39e;
+
+  /* Semantic Feedback */
+  --color-success: #0f7a68;
+  --color-success-text: #047857;
+  --color-success-bg: #ecfdf5;
+  --color-success-border: #a7f3d0;
+
+  --color-warning: #d97706;
+  --color-warning-text: #92400e;
+  --color-warning-bg: #fffbeb;
+  --color-warning-border: #fde68a;
+
+  --color-danger: #dc2626;
+  --color-danger-hover: #b91c1c;
+  --color-danger-text: #b91c1c;
+  --color-danger-bg: #fef2f2;
+  --color-danger-border: #fecaca;
+
+  --color-info: #0284c7;
+  --color-info-text: #0369a1;
+  --color-info-bg: #f0f9ff;
+  --color-info-border: #bae6fd;
+
+  /* Borrow & Bill Status Tokens */
+  --status-paid-bg: #ecfdf5;
+  --status-paid-text: #047857;
+  --status-paid-border: #a7f3d0;
+
+  --status-partial-bg: #fffbeb;
+  --status-partial-text: #92400e;
+  --status-partial-border: #fde68a;
+
+  --status-pending-bg: #f1f5f9;
+  --status-pending-text: #475569;
+  --status-pending-border: #cbd5e1;
+
+  --status-overdue-bg: #fef2f2;
+  --status-overdue-text: #b91c1c;
+  --status-overdue-border: #fecaca;
+
+  /* Chart Palette */
+  --chart-1: #0f7a68;
+  --chart-2: #4fb09b;
+  --chart-3: #dcbe88;
+  --chart-4: #64748b;
+  --chart-5: #cf9f5c;
+  --chart-6: #d05e3e;
+
+  /* Scrollbar & Skeleton */
+  --color-scroll-thumb: #cbd5cf;
+  --color-scroll-thumb-hover: #94a39e;
+  --color-skeleton-base: #e9eeea;
+  --color-skeleton-highlight: #f5f7f5;
+
+  /* Shadows */
+  --shadow-none: none;
+  --shadow-card: 0 1px 2px rgba(19, 35, 31, 0.03), 0 8px 24px -18px rgba(19, 35, 31, 0.12);
+  --shadow-card-hover: 0 16px 34px -24px rgba(15, 122, 104, 0.35);
+  --shadow-dropdown: 0 22px 55px -22px rgba(19, 35, 31, 0.42);
+  --shadow-modal: 0 30px 80px -24px rgba(10, 35, 30, 0.45);
+}
+
+/* Dark theme palette: legacy feature CSS tokens + Tailwind @theme semantic tokens */
+html[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Brand & Primary Interactive */
+  --color-primary: #12806c;
+  --color-primary-hover: #17917b;
+  --color-primary-active: #1da189;
+  --color-primary-disabled: #1d4a42;
+  --color-primary-soft: rgba(47, 168, 146, 0.16);
+  --color-primary-contrast: #ffffff;
+
+  /* Secondary & Neutrals */
+  --color-secondary: #93a69f;
+  --color-secondary-hover: #c2d0ca;
+  --color-secondary-contrast: #0a1311;
+
+  /* Surfaces & Canvas */
+  --color-bg-canvas: #0a1311;
+  --color-bg-surface: #111c19;
+  --color-bg-surface-subtle: #0d1715;
+  --color-bg-tile: #13231f;
+  --color-bg-topbar: rgba(17, 28, 25, 0.88);
+  --color-bg-table-header: #0e1816;
+  --color-bg-row-hover: #14211d;
+  --color-bg-selected: #153029;
+  --color-bg-disabled-row: rgba(255, 255, 255, 0.03);
+  --color-bg-backdrop: rgba(0, 0, 0, 0.65);
+
+  /* Borders & Dividers */
+  --color-border-subtle: #1e2d28;
+  --color-border-card: #1e2d28;
+  --color-border-control: #263832;
+  --color-border-control-hover: #365048;
+  --color-border-checkbox: #365048;
+  --color-focus-ring: #3ec4ab;
+
+  /* Text Hierarchy */
+  --color-text-primary: #e8f0ec;
+  --color-text-secondary: #c2d0ca;
+  --color-text-muted: #93a69f;
+  --color-text-tertiary: #93a69f;
+  --color-text-decorative: #6f827b;
+
+  /* Semantic Feedback */
+  --color-success: #34d399;
+  --color-success-text: #6ee7c0;
+  --color-success-bg: #0e2820;
+  --color-success-border: #1d4d3f;
+
+  --color-warning: #f59e0b;
+  --color-warning-text: #fbbf24;
+  --color-warning-bg: #2a2113;
+  --color-warning-border: #5c4622;
+
+  --color-danger: #dc2626;
+  --color-danger-hover: #b91c1c;
+  --color-danger-text: #fca5a5;
+  --color-danger-bg: #2b1516;
+  --color-danger-border: #5f2a2d;
+
+  --color-info: #38bdf8;
+  --color-info-text: #7dd3fc;
+  --color-info-bg: #0f2430;
+  --color-info-border: #1f4458;
+
+  /* Borrow & Bill Status Tokens */
+  --status-paid-bg: #0e2820;
+  --status-paid-text: #6ee7c0;
+  --status-paid-border: #1d4d3f;
+
+  --status-partial-bg: #2a2113;
+  --status-partial-text: #fcd34d;
+  --status-partial-border: #5c4622;
+
+  --status-pending-bg: #182321;
+  --status-pending-text: #b3c2bc;
+  --status-pending-border: #2c3d38;
+
+  --status-overdue-bg: #2b1516;
+  --status-overdue-text: #fca5a5;
+  --status-overdue-border: #5f2a2d;
+
+  /* Chart Palette */
+  --chart-1: #3ec4ab;
+  --chart-2: #6da8f5;
+  --chart-3: #d9b677;
+  --chart-4: #94a3b8;
+  --chart-5: #e0a45f;
+  --chart-6: #e07a5f;
+
+  /* Scrollbar & Skeleton */
+  --color-scroll-thumb: #31443d;
+  --color-scroll-thumb-hover: #4a6158;
+  --color-skeleton-base: #182521;
+  --color-skeleton-highlight: #22332d;
+
+  /* Shadows */
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 24px -18px rgba(0, 0, 0, 0.7);
+  --shadow-card-hover: 0 16px 34px -24px rgba(0, 0, 0, 0.8);
+  --shadow-dropdown: 0 22px 55px -22px rgba(0, 0, 0, 0.7);
+  --shadow-modal: 0 30px 80px -24px rgba(0, 0, 0, 0.75);
+
+  /* Sidebar */
+  --sidebar-bg: #0d1715;
+  --sidebar-hover-bg: #14211d;
+  --sidebar-active-bg: #153029;
+  --sidebar-active-indicator: #3ec4ab;
+  --sidebar-border: #1e2d28;
+  --sidebar-text: #c2d0ca;
+  --sidebar-text-active: #d7f7ef;
+  --sidebar-group-label: #93a69f;
+
+  /* Tailwind @theme semantic colors (utilities resolve these variables) */
+  --color-canvas: #0a1311;
+  --color-surface: #111c19;
+  --color-surface-subtle: #0d1715;
+  --color-ink: #e8f0ec;
+  --color-ink-soft: #c2d0ca;
+  --color-muted: #93a69f;
+  --color-line: #1e2d28;
+  --color-line-strong: #365048;
+
+  /* Tailwind @theme brand scale (keeps light text on dark surfaces readable) */
+  --color-brand-50: #10241f;
+  --color-brand-100: #16332c;
+  --color-brand-200: #1f4a40;
+  --color-brand-300: #2c6658;
+  --color-brand-400: #3c917e;
+  --color-brand-500: #2ca08a;
+  --color-brand-600: #12806c;
+  --color-brand-700: #3ec4ab;
+  --color-brand-800: #7ddcc7;
+  --color-brand-900: #a9e9da;
+  --color-brand-950: #d7f7ef;
+
+  /* Warm sand & clay accents (lighter steps stay warm for accent dots/bars) */
+  --color-sand-50: #2a2118;
+  --color-sand-100: #33281b;
+  --color-sand-200: #4d3a24;
+  --color-sand-700: #e6c48c;
+  --color-sand-800: #f2dcb4;
+
+  --color-clay-50: #2e1b14;
+  --color-clay-100: #3d251b;
+  --color-clay-200: #5a3325;
+  --color-clay-700: #f0a184;
+
+  --color-rose-50: #2b1519;
+  --color-rose-100: #3d1d24;
+  --color-rose-200: #5a2a33;
+  --color-rose-700: #fda4af;
+
+  /* Tailwind default palette steps used by status chips, alerts and KPI tones */
+  --color-red-50: #2b1516;
+  --color-red-100: #3b1b1d;
+  --color-red-200: #5f2a2d;
+  --color-red-400: #f87171;
+  --color-red-700: #fca5a5;
+  --color-red-800: #fecaca;
+
+  --color-amber-50: #2a2113;
+  --color-amber-100: #3b2d18;
+  --color-amber-200: #5c4622;
+  --color-amber-700: #fbbf24;
+  --color-amber-800: #fcd34d;
+  --color-amber-900: #fde68a;
+
+  --color-emerald-50: #0e2820;
+  --color-emerald-200: #1d4d3f;
+  --color-emerald-700: #6ee7b7;
+
+  --color-sky-50: #0f2430;
+  --color-sky-100: #15303f;
+  --color-sky-200: #1f4458;
+  --color-sky-700: #7dd3fc;
+
+  --color-slate-100: #1a2523;
+  --color-slate-200: #273733;
+  --color-slate-300: #52635e;
+  --color-slate-400: #7c8f88;
+  --color-slate-600: #b3c2bc;
+}
+
+/* White Sidebar Default (Vastraa Design) */
+:root,
+[data-sidebar='light'] {
+  --sidebar-bg: #ffffff;
+  --sidebar-hover-bg: #f4f6f2;
+  --sidebar-active-bg: #eff8f5;
+  --sidebar-active-indicator: #0f7a68;
+  --sidebar-border: #e3e8e3;
+  --sidebar-text: #30443f;
+  --sidebar-text-active: #0f423b;
+  --sidebar-group-label: #697a75;
+}
+
+/* Typography, Spacing, Radius, Borders, Z-Index & Motion Tokens */
+:root {
+  --font-heading: 'Manrope Variable', 'Manrope', ui-sans-serif, system-ui, sans-serif;
+  --font-body: 'Manrope Variable', 'Manrope', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, monospace;
+
+  --text-2xs: 0.6875rem;
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 1.75rem;
+
+  --font-regular: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+
+  --lh-tight: 1.2;
+  --lh-snug: 1.35;
+  --lh-normal: 1.5;
+  --lh-relaxed: 1.6;
+
+  --num-variant: tabular-nums;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  --shell-sidebar-width: 264px;
+  --shell-sidebar-collapsed: 72px;
+  --shell-topbar-height: 64px;
+  --shell-content-pad-x: 28px;
+  --shell-content-pad-y: 24px;
+  --card-pad-dashboard: 24px;
+  --card-pad-dense: 16px;
+  --grid-gap-dashboard: 20px;
+  --grid-gap-dense: 12px;
+
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 9999px;
+  --radius-full: 9999px;
+
+  --border-width: 1px;
+  --border-card: 1px solid var(--color-border-card);
+  --border-control: 1px solid var(--color-border-control);
+  --border-table: 1px solid var(--color-border-subtle);
+
+  --z-sticky-foot: 1;
+  --z-sticky-head: 2;
+  --z-sticky-corner: 3;
+  --z-sidebar: 30;
+  --z-floating-bar: 35;
+  --z-backdrop: 50;
+  --z-modal: 55;
+  --z-topbar: 20;
+  --z-dropdown: 75;
+  --z-toast: 120;
+
+  --duration-fast: 150ms;
+  --duration-base: 200ms;
+  --duration-slow: 260ms;
+  --easing-standard: cubic-bezier(0.16, 1, 0.3, 1);
+  --easing-exit: cubic-bezier(0.4, 0, 1, 1);
+}

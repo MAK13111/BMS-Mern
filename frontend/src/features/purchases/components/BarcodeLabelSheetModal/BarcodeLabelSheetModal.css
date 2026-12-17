@@ -1,0 +1,88 @@
+.bms-bc-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+  padding: var(--space-3);
+  border: var(--border-table);
+  border-radius: var(--radius-md);
+  background-color: var(--color-bg-surface-subtle);
+}
+
+.bms-bc-toggles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  font-size: var(--text-sm);
+}
+
+.bms-bc-toggles label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  cursor: pointer;
+}
+
+.bms-bc-sheet {
+  display: grid;
+  gap: 8px;
+  background-color: #ffffff;
+  color: #000000;
+  padding: 12px;
+  border: var(--border-card);
+  border-radius: var(--radius-sm);
+}
+
+.bms-bc-label {
+  border: 1px dotted #cbd5e1;
+  padding: 6px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  text-align: center;
+  background-color: #ffffff;
+  color: #000000;
+  break-inside: avoid;
+}
+
+.bms-bc-label__shop {
+  font-size: 8px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.bms-bc-label__item {
+  font-size: 9px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.bms-bc-label__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  font-size: 9px;
+  margin-top: 2px;
+}
+
+.bms-bc-label__id {
+  font-family: var(--font-mono);
+  font-size: 8px;
+}
+
+.bms-bc-label__price {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  .bms-bc-sheet {
+    border: none;
+    padding: 0;
+  }
+}

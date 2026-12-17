@@ -1,0 +1,33 @@
+.bms-ex-dual {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+}
+
+.bms-ex-pane {
+  background-color: var(--color-bg-surface);
+  border: var(--border-card);
+  border-radius: var(--radius-md);
+  padding: var(--card-pad-dense);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.bms-ex-bar {
+  background-color: var(--color-bg-surface);
+  border: var(--border-card);
+  border-radius: var(--radius-md);
+  padding: var(--card-pad-dense);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+@media (max-width: 1023px) {
+  .bms-ex-dual {
+    grid-template-columns: 1fr;
+  }
+}

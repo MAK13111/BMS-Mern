@@ -1,0 +1,114 @@
+.bms-table-shell {
+  border: 1px solid var(--color-border-card);
+  border-radius: 18px;
+  background-color: var(--color-bg-surface);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+.bms-table-error {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  background-color: var(--color-danger-bg);
+  color: var(--color-danger-text);
+  border-bottom: 1px solid var(--color-danger-border);
+  font-size: var(--text-sm);
+}
+
+.bms-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.bms-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: var(--text-sm);
+}
+
+.bms-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-sticky-head);
+  height: 42px;
+  padding: 0 var(--space-3);
+  background-color: var(--color-bg-table-header);
+  color: var(--color-text-secondary);
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  border-bottom: var(--border-table);
+  white-space: nowrap;
+}
+
+.bms-table__sort-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  border: none;
+  background: transparent;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.bms-table tbody tr {
+  height: 48px;
+  border-bottom: var(--border-table);
+  transition: background-color var(--duration-fast) var(--easing-standard);
+}
+
+.bms-table--dense tbody tr {
+  height: 40px;
+}
+
+.bms-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.bms-table tbody tr:hover {
+  background-color: var(--color-bg-row-hover);
+}
+
+.bms-table td {
+  padding: var(--space-2) var(--space-3);
+  color: var(--color-text-primary);
+  vertical-align: middle;
+}
+
+.bms-table__cell--right {
+  text-align: right;
+}
+
+.bms-table__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border-top: var(--border-table);
+  background-color: var(--color-bg-surface-subtle);
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+}
+
+.bms-table__pager {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.bms-table__page-size {
+  height: 30px;
+  padding: 0 var(--space-2);
+  border: var(--border-control);
+  border-radius: var(--radius-xs);
+  background-color: var(--color-bg-surface);
+  color: var(--color-text-primary);
+  font-size: var(--text-xs);
+}
